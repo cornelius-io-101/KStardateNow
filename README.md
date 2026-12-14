@@ -58,7 +58,7 @@ $$
 Detailed build and installation instructions for Debian/Ubuntu, Fedora, Arch Linux, and openSUSE are available in **[docs/BUILDING.md](docs/BUILDING.md)**.
 
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/KStardateNow.git
+git clone https://github.com/cornelius-io-101/KStardateNow.git
 cd KStardateNow
 
 cmake -B build -DCMAKE_BUILD_TYPE=Release
