@@ -41,7 +41,7 @@ sudo zypper install -y gcc-c++ cmake qt6-widgets-devel
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<YOUR-USERNAME>/KStardateNow.git
+git clone https://github.com/cornelius-io-101/KStardateNow.git
 cd KStardateNow
 
 # 2. Configure the build directory
